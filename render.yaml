@@ -1,0 +1,20 @@
+# Optional "Blueprint". You can also fill the same values in manually in the Render dashboard (see README section 6).
+services:
+  - type: web
+    name: situation2rights
+    runtime: python
+    plan: starter            # free (512 MB RAM) is likely too small for the embedding model + ChromaDB
+    buildCommand: bash scripts/render_build.sh
+    startCommand: python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.14.1
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ADMIN_SECRET
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash
+      - key: FASTEMBED_CACHE_PATH
+        value: /opt/render/project/src/.fastembed

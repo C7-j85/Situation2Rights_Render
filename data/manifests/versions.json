@@ -1,0 +1,585 @@
+{
+  "documents": {
+    "constitution-of-india": {
+      "doc_type": "constitution",
+      "title": "The Constitution of India",
+      "versions": [
+        {
+          "version_id": "constitution-of-india@2026-05-01",
+          "sha256": "4c8e93689ec245e26db08e22b5ff3ad645c98736f0e5b7c8b6638acd7861f85b",
+          "path": "raw/constitution/constitution-of-india__2026-05-01__4c8e9368.pdf",
+          "registered_at": "2026-12-13T09:48:45+00:00",
+          "title": "The Constitution of India",
+          "jurisdiction": "India (Union)",
+          "source_authority": "Legislative Department, Ministry of Law and Justice, Government of India (per title page)",
+          "source_url": "https://www.legislative.gov.in/documents",
+          "edition_as_on": "2026-05-01",
+          "publication_date": "",
+          "commencement_date": "1950-01-26",
+          "file_origin": "user_supplied",
+          "status": "active",
+          "validation": {
+            "passed": true,
+            "problems": [],
+            "articles_parsed_ratio": 0.998,
+            "parse_report": {
+              "contents_articles": 505,
+              "parsed_articles": 504,
+              "missing_articles": [],
+              "absent_omitted": [
+                "238"
+              ],
+              "unlisted_candidates": [
+                "731D (p49)"
+              ],
+              "low_confidence_titles": [
+                "232 (0.12)"
+              ],
+              "schedules_found": [
+                "FIRST",
+                "SECOND",
+                "THIRD",
+                "FOURTH",
+                "FIFTH",
+                "SIXTH",
+                "SEVENTH",
+                "EIGHTH",
+                "NINTH",
+                "TENTH",
+                "ELEVENTH",
+                "TWELFTH"
+              ],
+              "schedules_missing": [],
+              "preamble_found": true,
+              "notes": [
+                "Second Schedule heading is absent from the PDF text layer; located by its article-reference line.",
+                "Appendices (pages 382-402) are not parsed in this version."
+              ]
+            },
+            "at": "2026-12-13T09:48:45+00:00"
+          },
+          "history": [
+            {
+              "at": "2026-12-13T09:48:45+00:00",
+              "to": "registered"
+            },
+            {
+              "at": "2026-12-13T09:48:45+00:00",
+              "to": "validated",
+              "note": "validation passed"
+            },
+            {
+              "at": "2026-12-13T09:48:45+00:00",
+              "to": "active",
+              "note": "activated"
+            }
+          ]
+        }
+      ],
+      "active": "constitution-of-india@2026-05-01"
+    },
+    "rte-act-2009": {
+      "doc_type": "central_act",
+      "title": "Right of Children to Free and Compulsory Education Act, 2009",
+      "versions": [
+        {
+          "version_id": "rte-act-2009@user-copy",
+          "sha256": "e20969d58ee28da3bfe92fa399ae2007d6655c5535016d45ee513989eaeb8ddd",
+          "path": "raw/central_acts/right-of-children-to-free-and-compulsory-education-act-2009.pdf",
+          "registered_at": "2026-12-13T09:48:45+00:00",
+          "title": "Right of Children to Free and Compulsory Education Act, 2009",
+          "jurisdiction": "India (Union)",
+          "source_authority": "Gazette of India (scanned copy, OCR'd)",
+          "source_url": "https://www.indiacode.nic.in/",
+          "edition_as_on": "",
+          "publication_date": "",
+          "commencement_date": "",
+          "file_origin": "user_supplied",
+          "status": "active",
+          "validation": {
+            "passed": true,
+            "parse_report": {
+              "sections_found": 10,
+              "first": "1",
+              "last": "12",
+              "skipped_numbers": [
+                "8",
+                "9"
+              ],
+              "chain_candidates": 6,
+              "notes": [
+                "Text after 'THE SCHEDULE' (schedule/statement) not parsed.",
+                "POSSIBLE TRUNCATION: section headings up to 38 appear after section 12, but could not be chained. Sections beyond the last parsed one are NOT indexed.",
+                "2 section number(s) not located (may be missing from the PDF or mis-detected)."
+              ],
+              "quality": "review"
+            },
+            "problems": [],
+            "coverage_note": "partial",
+            "at": "2026-12-13T09:48:45+00:00"
+          },
+          "history": [
+            {
+              "at": "2026-12-13T09:48:45+00:00",
+              "to": "registered"
+            },
+            {
+              "at": "2026-12-13T09:48:45+00:00",
+              "to": "validated",
+              "note": "validation passed"
+            },
+            {
+              "at": "2026-12-13T09:48:45+00:00",
+              "to": "active",
+              "note": "activated"
+            }
+          ]
+        }
+      ],
+      "active": "rte-act-2009@user-copy"
+    },
+    "bnss-2023": {
+      "doc_type": "central_act",
+      "title": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "versions": [
+        {
+          "version_id": "bnss-2023@user-copy",
+          "sha256": "5e60e2afe30d0fe7eca4f8126301146b76c86a444e690581f81eb564843517fe",
+          "path": "raw/central_acts/bharatiya-nagrik-suraksha-sanhita-2023.pdf",
+          "registered_at": "2026-12-13T09:48:46+00:00",
+          "title": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "jurisdiction": "India (Union)",
+          "source_authority": "Gazette of India (Extraordinary)",
+          "source_url": "https://www.indiacode.nic.in/",
+          "edition_as_on": "",
+          "publication_date": "",
+          "commencement_date": "",
+          "file_origin": "user_supplied",
+          "status": "active",
+          "validation": {
+            "passed": true,
+            "parse_report": {
+              "sections_found": 531,
+              "first": "1",
+              "last": "531",
+              "skipped_numbers": [],
+              "chain_candidates": 5,
+              "notes": [
+                "Text after 'THE FIRST SCHEDULE' (schedule/statement) not parsed."
+              ],
+              "quality": "ok"
+            },
+            "problems": [],
+            "coverage_note": "ok",
+            "at": "2026-12-13T09:48:59+00:00"
+          },
+          "history": [
+            {
+              "at": "2026-12-13T09:48:46+00:00",
+              "to": "registered"
+            },
+            {
+              "at": "2026-12-13T09:48:59+00:00",
+              "to": "validated",
+              "note": "validation passed"
+            },
+            {
+              "at": "2026-12-13T09:48:59+00:00",
+              "to": "active",
+              "note": "activated"
+            }
+          ]
+        }
+      ],
+      "active": "bnss-2023@user-copy"
+    },
+    "bns-2023": {
+      "doc_type": "central_act",
+      "title": "Bharatiya Nyaya Sanhita, 2023",
+      "versions": [
+        {
+          "version_id": "bns-2023@user-copy",
+          "sha256": "c9da896e7a16c481a46235789f74f545b7a9ed7f3a5c8049d0b1b9252c6731f4",
+          "path": "raw/central_acts/baratiya-nyaya-sanhitha-2023.pdf",
+          "registered_at": "2026-12-13T09:49:00+00:00",
+          "title": "Bharatiya Nyaya Sanhita, 2023",
+          "jurisdiction": "India (Union)",
+          "source_authority": "Government of India",
+          "source_url": "https://www.indiacode.nic.in/",
+          "edition_as_on": "",
+          "publication_date": "",
+          "commencement_date": "",
+          "file_origin": "user_supplied",
+          "status": "active",
+          "validation": {
+            "passed": true,
+            "parse_report": {
+              "sections_found": 357,
+              "first": "1",
+              "last": "358",
+              "skipped_numbers": [
+                "168"
+              ],
+              "chain_candidates": 5,
+              "notes": [
+                "1 section number(s) not located (may be missing from the PDF or mis-detected)."
+              ],
+              "quality": "review"
+            },
+            "problems": [],
+            "coverage_note": "partial",
+            "at": "2026-12-13T09:49:09+00:00"
+          },
+          "history": [
+            {
+              "at": "2026-12-13T09:49:00+00:00",
+              "to": "registered"
+            },
+            {
+              "at": "2026-12-13T09:49:09+00:00",
+              "to": "validated",
+              "note": "validation passed"
+            },
+            {
+              "at": "2026-12-13T09:49:09+00:00",
+              "to": "active",
+              "note": "activated"
+            }
+          ]
+        }
+      ],
+      "active": "bns-2023@user-copy"
+    },
+    "pcr-act-1955": {
+      "doc_type": "central_act",
+      "title": "Protection of Civil Rights Act, 1955",
+      "versions": [
+        {
+          "version_id": "pcr-act-1955@user-copy",
+          "sha256": "8d884a0bfca90c39f92022b7654086b5d2428daf1bc06f9aaf5c74dd21a7aa55",
+          "path": "raw/central_acts/protection-of-civil-rights-act-1955.pdf",
+          "registered_at": "2026-12-13T09:49:09+00:00",
+          "title": "Protection of Civil Rights Act, 1955",
+          "jurisdiction": "India (Union)",
+          "source_authority": "Government of India",
+          "source_url": "https://www.indiacode.nic.in/",
+          "edition_as_on": "",
+          "publication_date": "",
+          "commencement_date": "",
+          "file_origin": "user_supplied",
+          "status": "active",
+          "validation": {
+            "passed": true,
+            "parse_report": {
+              "sections_found": 8,
+              "first": "1",
+              "last": "8",
+              "skipped_numbers": [
+                "2"
+              ],
+              "chain_candidates": 8,
+              "notes": [
+                "Text after 'THE SCHEDULE' (schedule/statement) not parsed.",
+                "1 section number(s) not located (may be missing from the PDF or mis-detected)."
+              ],
+              "quality": "review"
+            },
+            "problems": [],
+            "coverage_note": "partial",
+            "at": "2026-12-13T09:49:09+00:00"
+          },
+          "history": [
+            {
+              "at": "2026-12-13T09:49:09+00:00",
+              "to": "registered"
+            },
+            {
+              "at": "2026-12-13T09:49:09+00:00",
+              "to": "validated",
+              "note": "validation passed"
+            },
+            {
+              "at": "2026-12-13T09:49:09+00:00",
+              "to": "active",
+              "note": "activated"
+            }
+          ]
+        }
+      ],
+      "active": "pcr-act-1955@user-copy"
+    },
+    "scst-poa-act-1989": {
+      "doc_type": "central_act",
+      "title": "Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989",
+      "versions": [
+        {
+          "version_id": "scst-poa-act-1989@user-copy",
+          "sha256": "a6a5e1b1e8babc6bfe4bb307cf1cc1b31be9871cec446726fb8c0af4e718bc92",
+          "path": "raw/central_acts/The_Scheduled_Castes_and_Scheduled_Tribes_act.pdf",
+          "registered_at": "2026-12-13T09:49:09+00:00",
+          "title": "Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989",
+          "jurisdiction": "India (Union)",
+          "source_authority": "Government of India",
+          "source_url": "https://www.indiacode.nic.in/",
+          "edition_as_on": "",
+          "publication_date": "",
+          "commencement_date": "",
+          "file_origin": "user_supplied",
+          "status": "active",
+          "validation": {
+            "passed": true,
+            "parse_report": {
+              "sections_found": 21,
+              "first": "1",
+              "last": "23",
+              "skipped_numbers": [
+                "2",
+                "3"
+              ],
+              "chain_candidates": 7,
+              "notes": [
+                "2 section number(s) not located (may be missing from the PDF or mis-detected)."
+              ],
+              "quality": "review"
+            },
+            "problems": [],
+            "coverage_note": "partial",
+            "at": "2026-12-13T09:49:09+00:00"
+          },
+          "history": [
+            {
+              "at": "2026-12-13T09:49:09+00:00",
+              "to": "registered"
+            },
+            {
+              "at": "2026-12-13T09:49:09+00:00",
+              "to": "validated",
+              "note": "validation passed"
+            },
+            {
+              "at": "2026-12-13T09:49:09+00:00",
+              "to": "active",
+              "note": "activated"
+            }
+          ]
+        }
+      ],
+      "active": "scst-poa-act-1989@user-copy"
+    },
+    "ccs-conduct-rules-1964-slides": {
+      "doc_type": "rule",
+      "title": "Central Civil Services (Conduct) Rules, 1964 - slide presentation",
+      "versions": [
+        {
+          "version_id": "ccs-conduct-rules-1964-slides@user-copy",
+          "sha256": "443508148cc959f19ca8eb1610e16d60904043f6f3320c7ec70fe7e47b1da625",
+          "path": "raw/central_acts/central-civil-services-conduct-rules.pdf",
+          "registered_at": "2026-12-13T09:49:09+00:00",
+          "title": "Central Civil Services (Conduct) Rules, 1964 - slide presentation",
+          "jurisdiction": "India (Union)",
+          "source_authority": "Unknown (presentation)",
+          "source_url": "",
+          "edition_as_on": "",
+          "publication_date": "",
+          "commencement_date": "",
+          "file_origin": "user_supplied",
+          "status": "registered",
+          "validation": null,
+          "history": [
+            {
+              "at": "2026-12-13T09:49:09+00:00",
+              "to": "registered"
+            }
+          ]
+        }
+      ],
+      "active": null
+    },
+    "ka-police-act-1963": {
+      "doc_type": "karnataka_act",
+      "title": "Karnataka Police Act, 1963",
+      "versions": [
+        {
+          "version_id": "ka-police-act-1963@user-copy",
+          "sha256": "7591e9bf0137a42e83091238fc3c772cc25f5add3eb49027c32abe5ddc307a97",
+          "path": "raw/karnataka_acts/karnataka-police-act-1963.pdf",
+          "registered_at": "2026-12-13T09:49:09+00:00",
+          "title": "Karnataka Police Act, 1963",
+          "jurisdiction": "Karnataka",
+          "source_authority": "Government of Karnataka (DPAL)",
+          "source_url": "https://dpal.karnataka.gov.in/",
+          "edition_as_on": "",
+          "publication_date": "",
+          "commencement_date": "",
+          "file_origin": "user_supplied",
+          "status": "active",
+          "validation": {
+            "passed": true,
+            "parse_report": {
+              "sections_found": 56,
+              "first": "4",
+              "last": "65",
+              "skipped_numbers": [
+                "1",
+                "2",
+                "3",
+                "7",
+                "10",
+                "11",
+                "26",
+                "27",
+                "37",
+                "57"
+              ],
+              "chain_candidates": 16,
+              "notes": [
+                "Sections before 4 were not found in the PDF text; the document starts mid-way.",
+                "Text after 'SCHEDULE III' (schedule/statement) not parsed.",
+                "POSSIBLE TRUNCATION: section headings up to 104 appear after section 65, but could not be chained. Sections beyond the last parsed one are NOT indexed.",
+                "10 section number(s) not located (may be missing from the PDF or mis-detected)."
+              ],
+              "quality": "review"
+            },
+            "problems": [],
+            "coverage_note": "partial",
+            "at": "2026-12-13T09:49:15+00:00"
+          },
+          "history": [
+            {
+              "at": "2026-12-13T09:49:09+00:00",
+              "to": "registered"
+            },
+            {
+              "at": "2026-12-13T09:49:15+00:00",
+              "to": "validated",
+              "note": "validation passed"
+            },
+            {
+              "at": "2026-12-13T09:49:15+00:00",
+              "to": "active",
+              "note": "activated"
+            }
+          ]
+        }
+      ],
+      "active": "ka-police-act-1963@user-copy"
+    },
+    "ka-education-act-1983": {
+      "doc_type": "karnataka_act",
+      "title": "Karnataka Education Act, 1983",
+      "versions": [
+        {
+          "version_id": "ka-education-act-1983@user-copy",
+          "sha256": "1f24791dab4e50609bade7efa3c42c101ba31f3b08e1a88cff7c6c26cf91298e",
+          "path": "raw/karnataka_acts/karnataka-education-at-1983.pdf",
+          "registered_at": "2026-12-13T09:49:21+00:00",
+          "title": "Karnataka Education Act, 1983",
+          "jurisdiction": "Karnataka",
+          "source_authority": "Government of Karnataka (scanned copy, OCR'd)",
+          "source_url": "https://dpal.karnataka.gov.in/",
+          "edition_as_on": "",
+          "publication_date": "",
+          "commencement_date": "",
+          "file_origin": "user_supplied",
+          "status": "active",
+          "validation": {
+            "passed": true,
+            "parse_report": {
+              "sections_found": 140,
+              "first": "3",
+              "last": "146",
+              "skipped_numbers": [
+                "1",
+                "2",
+                "13",
+                "68",
+                "69",
+                "75"
+              ],
+              "chain_candidates": 12,
+              "notes": [
+                "Sections before 3 were not found in the PDF text; the document starts mid-way.",
+                "Text after 'SCHEDULE |' (schedule/statement) not parsed.",
+                "6 section number(s) not located (may be missing from the PDF or mis-detected)."
+              ],
+              "quality": "review"
+            },
+            "problems": [],
+            "coverage_note": "partial",
+            "at": "2026-12-13T09:49:24+00:00"
+          },
+          "history": [
+            {
+              "at": "2026-12-13T09:49:21+00:00",
+              "to": "registered"
+            },
+            {
+              "at": "2026-12-13T09:49:24+00:00",
+              "to": "validated",
+              "note": "validation passed"
+            },
+            {
+              "at": "2026-12-13T09:49:24+00:00",
+              "to": "active",
+              "note": "activated"
+            }
+          ]
+        }
+      ],
+      "active": "ka-education-act-1983@user-copy"
+    },
+    "ka-civil-services-gr-rules-1977": {
+      "doc_type": "rule",
+      "title": "Karnataka Civil Services (General Recruitment) Rules, 1977 (amended up to December 2020)",
+      "versions": [
+        {
+          "version_id": "ka-civil-services-gr-rules-1977@user-copy",
+          "sha256": "123607207a6c6d574c36a7e600853c9d86030ce23d5a76cc53b0ba440a8888a8",
+          "path": "raw/karnataka_acts/karnataka-civil-services-general-recruitment-rules.pdf",
+          "registered_at": "2026-12-13T09:49:24+00:00",
+          "title": "Karnataka Civil Services (General Recruitment) Rules, 1977 (amended up to December 2020)",
+          "jurisdiction": "Karnataka",
+          "source_authority": "DPAR, Government of Karnataka",
+          "source_url": "https://karnataka.gov.in/",
+          "edition_as_on": "",
+          "publication_date": "",
+          "commencement_date": "",
+          "file_origin": "user_supplied",
+          "status": "active",
+          "validation": {
+            "passed": true,
+            "parse_report": {
+              "sections_found": 21,
+              "first": "1",
+              "last": "21",
+              "skipped_numbers": [],
+              "chain_candidates": 5,
+              "notes": [],
+              "quality": "ok"
+            },
+            "problems": [],
+            "coverage_note": "ok",
+            "at": "2026-12-13T09:49:25+00:00"
+          },
+          "history": [
+            {
+              "at": "2026-12-13T09:49:24+00:00",
+              "to": "registered"
+            },
+            {
+              "at": "2026-12-13T09:49:25+00:00",
+              "to": "validated",
+              "note": "validation passed"
+            },
+            {
+              "at": "2026-12-13T09:49:25+00:00",
+              "to": "active",
+              "note": "activated"
+            }
+          ]
+        }
+      ],
+      "active": "ka-civil-services-gr-rules-1977@user-copy"
+    }
+  }
+}

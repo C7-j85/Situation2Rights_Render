@@ -1,0 +1,1 @@
+{"_comment": "Add ONLY rules verified against an official source. Each rule needs verified:true and a source. Example fields: rule_id, remedy_id, trigger_event, period{value,unit}, exclusions_note, source.", "rules": []}

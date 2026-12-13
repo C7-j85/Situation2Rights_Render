@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+frontend/dist/
+data/indexes/
+# processed data is rebuilt by the ingestion command, EXCEPT the tiny OCR cache (needed on servers without Tesseract)
+data/processed/*
+!data/processed/ocr_cache/
+data/*.sqlite3
+.pytest_cache/
+.fastembed/
